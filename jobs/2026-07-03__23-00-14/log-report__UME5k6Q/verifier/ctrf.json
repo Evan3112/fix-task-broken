@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783099827.877698,
+            "stop": 1783099827.9128656
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0006113849995017517,
+                "start": 1783099827.8905165,
+                "stop": 1783099827.8918219,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_has_required_keys",
+                "status": "passed",
+                "duration": 0.00048798600073496345,
+                "start": 1783099827.8920662,
+                "stop": 1783099827.8932507,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests_correct",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0008289829984278185,
+                "start": 1783099827.8935134,
+                "stop": 1783099827.9081714,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests_correct():\n        \"\"\"total_requests matches the number of log lines (6).\"\"\"\n        data = _load_report()\n>       assert data[\"total_requests\"] == 6, (\n            f\"expected total_requests=6, got {data.get('total_requests')}\"\n        )\nE       AssertionError: expected total_requests=6, got 12\nE       assert 12 == 6\n\n/tests/test_outputs.py:29: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips_correct",
+                "status": "passed",
+                "duration": 0.000740977000532439,
+                "start": 1783099827.908406,
+                "stop": 1783099827.9102454,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path_correct",
+                "status": "passed",
+                "duration": 0.000695261998771457,
+                "start": 1783099827.9106693,
+                "stop": 1783099827.912054,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
